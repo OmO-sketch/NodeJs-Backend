@@ -52,13 +52,13 @@ This Node.js backend application provides a robust solution for User Profile Man
 1. **Clone the repository:**
 
    ```bash
-   git clone https://github.com/dheeraj2897/Node-js-backend-development.git
+   git clone https://github.com/OmO-sketch/NodeJs-Backend.git
     ```
 
 2. **Go to the project directory:**
 
     ```bash
-    cd Node-js-backend-development
+    cd NodeJs-Backend
     ```
 
 3. **Install dependencies:**
